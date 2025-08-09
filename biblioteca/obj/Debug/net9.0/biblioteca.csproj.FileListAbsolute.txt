@@ -1,0 +1,14 @@
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\bin\Debug\net9.0\biblioteca.exe
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\bin\Debug\net9.0\biblioteca.deps.json
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\bin\Debug\net9.0\biblioteca.runtimeconfig.json
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\bin\Debug\net9.0\biblioteca.dll
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\bin\Debug\net9.0\biblioteca.pdb
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.AssemblyInfoInputs.cache
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.AssemblyInfo.cs
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.dll
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\refint\biblioteca.dll
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.pdb
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\biblioteca.genruntimeconfig.cache
+C:\Users\franc\Desktop\EjercicioPoo\biblioteca\obj\Debug\net9.0\ref\biblioteca.dll
